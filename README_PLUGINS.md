@@ -48,10 +48,13 @@ while still allowing full customization per project.
 
 
  - **Component API Routes** | [Details](src/joomla_plugin/d8252031-d758-4ed3-90a5-24e1c39efc6a) | [Settings](src/joomla_plugin/d8252031-d758-4ed3-90a5-24e1c39efc6a/item.json) | Registers the [[[ComponentNamespace]]] JSON:API routes.
+ - **Component API Routes J6** | [Details](src/joomla_plugin/289fad83-aad9-4db0-88c1-fcf352cd6296) | [Settings](src/joomla_plugin/289fad83-aad9-4db0-88c1-fcf352cd6296/item.json) | Registers the [[[ComponentNamespace]]] JSON:API routes.
  - **Component Commands** | [Details](src/joomla_plugin/5df401b4-c9a6-42c8-b50d-87f67c8a15f3) | [Settings](src/joomla_plugin/5df401b4-c9a6-42c8-b50d-87f67c8a15f3/item.json) | Register [[[ComponentNamespace]]] Commands @since 4.0.0
  - **Global Privacy J5** | [Details](src/joomla_plugin/8aa96d76-94e3-47d1-8dd8-f430b72ed0f7) | [Settings](src/joomla_plugin/8aa96d76-94e3-47d1-8dd8-f430b72ed0f7/item.json) | The plugin to fully integrate [[[component]]] with the privacy suite of Joomla.
+ - **Global Privacy J6** | [Details](src/joomla_plugin/6618d863-8751-4476-931a-5599fb9da7bb) | [Settings](src/joomla_plugin/6618d863-8751-4476-931a-5599fb9da7bb/item.json) | The plugin to fully integrate [[[component]]] with the privacy suite of Joomla.
  - **Powers Autoloader** | [Details](src/joomla_plugin/86dd28b5-18d4-437e-8a53-7eaf23478fc8) | [Settings](src/joomla_plugin/86dd28b5-18d4-437e-8a53-7eaf23478fc8/item.json) | Plugin to autoload the powers of [[[component]]]
  - **Update (git.vdm.dev) J5+** | [Details](src/joomla_plugin/5236660d-5dee-492b-925c-15b96cb6ea44) | [Settings](src/joomla_plugin/5236660d-5dee-492b-925c-15b96cb6ea44/item.json) | Add Access Token to easy update [[[Component]]]
+ - **Update (git.vdm.dev) J6+** | [Details](src/joomla_plugin/3b5356f1-2e9c-4ad4-868d-dd20f7c47cfe) | [Settings](src/joomla_plugin/3b5356f1-2e9c-4ad4-868d-dd20f7c47cfe/item.json) | Add Access Token to easy update [[[Component]]]
 
 ### All used in [Joomla Component Builder](https://www.joomlacomponentbuilder.com) - [Source](https://git.vdm.dev/joomla/Component-Builder) - [Mirror](https://github.com/vdm-io/Joomla-Component-Builder) - [Download](https://git.vdm.dev/joomla/pkg-component-builder/releases)
 

@@ -33,5 +33,26 @@
         "path": "src\/joomla_plugin\/d8252031-d758-4ed3-90a5-24e1c39efc6a",
         "settings": "src\/joomla_plugin\/d8252031-d758-4ed3-90a5-24e1c39efc6a\/item.json",
         "guid": "d8252031-d758-4ed3-90a5-24e1c39efc6a"
+    },
+    "289fad83-aad9-4db0-88c1-fcf352cd6296": {
+        "name": "Component API Routes J6",
+        "desc": "Registers the [[[ComponentNamespace]]] JSON:API routes.",
+        "path": "src\/joomla_plugin\/289fad83-aad9-4db0-88c1-fcf352cd6296",
+        "settings": "src\/joomla_plugin\/289fad83-aad9-4db0-88c1-fcf352cd6296\/item.json",
+        "guid": "289fad83-aad9-4db0-88c1-fcf352cd6296"
+    },
+    "6618d863-8751-4476-931a-5599fb9da7bb": {
+        "name": "Global Privacy J6",
+        "desc": "The plugin to fully integrate [[[component]]] with the privacy suite of Joomla.",
+        "path": "src\/joomla_plugin\/6618d863-8751-4476-931a-5599fb9da7bb",
+        "settings": "src\/joomla_plugin\/6618d863-8751-4476-931a-5599fb9da7bb\/item.json",
+        "guid": "6618d863-8751-4476-931a-5599fb9da7bb"
+    },
+    "3b5356f1-2e9c-4ad4-868d-dd20f7c47cfe": {
+        "name": "Update (git.vdm.dev) J6+",
+        "desc": "Add Access Token to easy update [[[Component]]]",
+        "path": "src\/joomla_plugin\/3b5356f1-2e9c-4ad4-868d-dd20f7c47cfe",
+        "settings": "src\/joomla_plugin\/3b5356f1-2e9c-4ad4-868d-dd20f7c47cfe\/item.json",
+        "guid": "3b5356f1-2e9c-4ad4-868d-dd20f7c47cfe"
     }
 }
